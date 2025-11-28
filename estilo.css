@@ -1,0 +1,173 @@
+* {
+    padding: 0px;
+    margin: 0px;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/*  nav-top*/
+
+#nav-top {
+    padding: 20px;
+    background-color: #1C1C1C;
+}
+
+#nav-top a {
+    color: #fff;
+}
+
+
+.nav-icons {
+    display: flex;
+    margin-left: 100px;
+}
+
+/*main */
+
+#main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+     background-color: #1C1C1C;
+     padding-bottom: 20px;
+}
+
+#contact-me{
+    text-decoration: underline;
+    color: rgb(87, 87, 125);
+
+}
+
+#contact-me:hover{
+    color: #f1f1f1;
+    cursor: pointer;
+}
+
+.title-main{
+    color: #8B7B8B;
+    font-weight: 900;
+    font-size: 50px;
+    
+}
+
+.image-dev{
+    border-radius: 20px;
+}
+
+.text-decoration{
+    text-decoration: underline;
+}
+
+
+/*section about me */
+
+.about-me{
+
+        background-color: #1C1C1C;
+
+}
+
+.title-about{
+    font-size: 40px;
+    font-weight: 900;
+     color: #8B7B8B;
+
+}
+
+
+.text-about-me{
+    color: #f1f1f1;
+    border-top: 5px solid #8B7B8B ;
+}
+
+.about-me-languages{
+    padding: 10px;
+}
+
+.text-about-me{
+    color: #f1f1f1;
+}
+
+
+/*  header-projects*/
+
+#header-projects{
+    display: flex;
+    justify-content: space-around;
+   align-items: center;
+}
+
+#main-projects{
+      background-color: #1C1C1C;
+     padding-bottom: 20px;
+     padding-top: 20px;
+
+}
+
+.divFilhaTamanhoMedio{
+    width: 40%;
+    margin: 10px;
+}
+
+.divFilhaHover:hover{
+    background-color: #8B7B8B;
+    color: #f1f1f1;
+    cursor: pointer;
+}
+
+
+
+
+/*media queries */
+
+/* X-Small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+
+    #main{
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+
+    #header-projects{
+        flex-wrap: wrap;
+    }
+   
+
+
+    
+}
+
+/* Small devices (landscape phones, less than 768px)*/
+@media (max-width: 767.98px) {
+     #main{
+        flex-wrap: wrap;
+          flex-direction: column;
+    }
+
+
+    
+    #header-projects{
+        flex-wrap: wrap;
+    }
+
+    
+
+    
+    
+}
+
+/* Medium devices (tablets, less than 992px)*/
+@media (max-width: 991.98px) {
+
+    
+}
+
+/* Large devices (desktops, less than 1200px)*/
+@media (max-width: 1199.98px) {
+
+    
+    
+}
+
+/* X-Large devices (large desktops, less than 1400px)*/
+@media (max-width: 1399.98px) {
+    
+}
